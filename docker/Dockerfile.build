@@ -5,7 +5,7 @@ MAINTAINER Bo-Yi Wu <appleboy.tw@gmail.com>
 RUN mkdir -p /tmp/build
 Add build.tar.gz /tmp/build/
 WORKDIR /tmp/build
-RUN go get -d
+RUN go get -v -d
 RUN sh script/build.sh
 
 CMD tar -czf - bin
